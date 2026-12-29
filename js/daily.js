@@ -3,7 +3,7 @@ import { startGame, guess } from "./game.js";
 // Daily puzzle logic. No DOM or storage here, so it is easy to test.
 
 export const LAUNCH_DAY = "2026-12-29"; // puzzle #1. Change this if you launch on a later day.
-export const SITE_URL = "https://jmsonday-oss.github.io/boxoffice_endgame/";
+export const SITE_URL = "https://boxofficeendgame.github.io/";
 
 // The puzzle day is the calendar date in Los Angeles, so it rolls over at
 // midnight Pacific, which is 3 AM Eastern all year.
