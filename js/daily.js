@@ -76,5 +76,5 @@ export function shareText(record, number) {
   const summary = record.won
     ? `⭐ ${record.correct} correct, made it to Endgame!`
     : `${record.correct} correct`;
-  return [`🎬 Box Office Endgame #${number}`, ...rows, summary, SITE_URL].join("\n");
+  return [`🎬 Box Office Endgame #${number}`, ...rows, summary, SITE_URL, "#boxofficeendgame"].join("\n");
 }
